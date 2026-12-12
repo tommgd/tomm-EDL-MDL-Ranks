@@ -1,5 +1,6 @@
 {
     "name": "Level Title Here",
+    "creator": "Level Creator",
     "id": 123456789,
     "gddlRating": "Tier 5",
     "promoted": "Promoted",
